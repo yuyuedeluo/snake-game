@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+}
+
+h1 {
+    color: #667eea;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.score-board {
+    background: #f0f0f0;
+    padding: 15px 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.score-board p {
+    margin: 5px 0;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.score-board span {
+    font-weight: bold;
+    color: #667eea;
+    font-size: 1.3em;
+}
+
+/* 難度選擇面板 */
+.difficulty-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.difficulty-panel h2 {
+    color: #667eea;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.difficulty-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.difficulty-btn {
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.difficulty-btn:hover {
+    border-color: #667eea;
+    background: #f0f4ff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.difficulty-btn .btn-title {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+.difficulty-btn .btn-desc {
+    font-size: 0.85em;
+    color: #999;
+}
+
+.difficulty-btn:active {
+    background: #667eea;
+    color: white;
+    border-color: #667eea;
+}
+
+.difficulty-btn:active .btn-title {
+    color: white;
+}
+
+.difficulty-btn:active .btn-desc {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.game-over-message {
+    background: #ff6b6b;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.game-over-message p {
+    margin: 5px 0;
+    font-size: 1em;
+}
+
+.game-over-message p:first-child {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+#gameCanvas {
+    border: 3px solid #667eea;
+    background-color: #1a1a2e;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 5px;
+    cursor: none;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.instructions {
+    text-align: left;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #555;
+    line-height: 1.6;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
+
+.instructions strong {
+    color: #667eea;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貪吃蛇遊戲</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>貪吃蛇遊戲</h1>
+        
+        <!-- 難度選擇面板 -->
+        <div id="difficultyPanel" class="difficulty-panel">
+            <h2>選擇難度</h2>
+            <div class="difficulty-buttons">
+                <button class="difficulty-btn" data-difficulty="easy" data-speed="150">
+                    <div class="btn-title">簡單</div>
+                    <div class="btn-desc">速度: 慢</div>
+                </button>
+                <button class="difficulty-btn" data-difficulty="normal" data-speed="100">
+                    <div class="btn-title">普通</div>
+                    <div class="btn-desc">速度: 中等</div>
+                </button>
+                <button class="difficulty-btn" data-difficulty="hard" data-speed="60">
+                    <div class="btn-title">困難</div>
+                    <div class="btn-desc">速度: 快</div>
+                </button>
+                <button class="difficulty-btn" data-difficulty="extreme" data-speed="30">
+                    <div class="btn-title">地獄</div>
+                    <div class="btn-desc">速度: 超快</div>
+                </button>
+            </div>
+        </div>
+
+        <div class="info">
+            <div class="score-board">
+                <p>分數: <span id="score">0</span></p>
+                <p>難度: <span id="difficulty">普通</span></p>
+            </div>
+            <div id="gameOverMessage" class="game-over-message" style="display: none;">
+                <p id="finalScore"></p>
+                <p>按 R 鍵重新開始</p>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400" style="display: none;"></canvas>
+        <div class="instructions">
+            <p><strong>控制方式：</strong></p>
+            <p>↑ ↓ ← → 或 WASD 控制蛇的方向</p>
+            <p>R 鍵重新開始遊戲</p>
+            <p><strong>規則：</strong></p>
+            <p>✓ 吃到紅色食物得1分，蛇身長度+1</p>
+            <p>✗ 撞到牆壁或咬到自己會遊戲結束</p>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>
